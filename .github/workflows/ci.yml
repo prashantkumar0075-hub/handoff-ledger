@@ -1,0 +1,16 @@
+name: replay
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 24}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: npm install --prefix .runtime --ignore-scripts --no-audit --no-fund openclaw@2026.12.16 @openclaw/lobster@2026.12.16
+      - run: python3 -m unittest -v
+      - run: node demo.mjs
+      - run: python3 verify.py
+      - run: diff <(python3 -c "import json;print(json.load(open('receipt.json'))['record']['sha256'])") <(python3 -c "import json;print(json.load(open('example.json'))['record']['sha256'])")

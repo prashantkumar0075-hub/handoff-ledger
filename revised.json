@@ -1,0 +1,58 @@
+{
+  "roster": [
+    {
+      "team": "MOPS",
+      "owner": "Ananya Rao",
+      "starts": "2026-12-21T08:00:00+05:30",
+      "ends": "2026-12-21T12:30:00+05:30"
+    },
+    {
+      "team": "QA",
+      "owner": "Bharat Mehta",
+      "starts": "2026-12-21T08:45:00+05:30",
+      "ends": "2026-12-21T11:30:00+05:30"
+    },
+    {
+      "team": "CRM",
+      "owner": "Dev Patel",
+      "starts": "2026-12-21T08:30:00+05:30",
+      "ends": "2026-12-21T13:00:00+05:30"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "HO-101",
+      "task": "Harborline webinar, suppression evidence",
+      "team": "QA",
+      "due": "2026-12-21T10:00:00+05:30",
+      "evidence": "QA-411"
+    },
+    {
+      "id": "HO-102",
+      "task": "Linden renewal, CRM audience check",
+      "team": "CRM",
+      "due": "2026-12-21T09:00:00+05:30",
+      "evidence": "QA-409"
+    },
+    {
+      "id": "HO-103",
+      "task": "Northline trial, seed proof",
+      "team": "MOPS",
+      "due": "2026-12-21T11:00:00+05:30",
+      "evidence": "QA-410"
+    },
+    {
+      "id": "HO-104",
+      "task": "Westmere launch, send owner handback",
+      "team": "MOPS",
+      "due": "2026-12-21T08:15:00+05:30"
+    },
+    {
+      "id": "HO-105",
+      "task": "Harborline, local proof copy",
+      "team": "QA",
+      "due": "2026-12-21T12:30:00+05:30",
+      "complete": true
+    }
+  ]
+}

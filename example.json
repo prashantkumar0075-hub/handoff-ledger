@@ -1,0 +1,208 @@
+{
+  "ok": true,
+  "status": "ok",
+  "approval": {
+    "prompt": "Accept this shift handoff? Open escalations and review items are attached.",
+    "diff": {
+      "before": [
+        {
+          "id": "HO-104",
+          "task": "Westmere launch, send owner handback",
+          "team": "MOPS",
+          "due_utc": "2026-12-21T02:45:00+00:00",
+          "assignee": null,
+          "coverage_at_utc": null,
+          "decision": "ESCALATE",
+          "reason": "deadline reached"
+        },
+        {
+          "id": "HO-102",
+          "task": "Linden renewal, CRM audience check",
+          "team": "CRM",
+          "due_utc": "2026-12-21T03:30:00+00:00",
+          "assignee": null,
+          "coverage_at_utc": null,
+          "decision": "ESCALATE",
+          "reason": "no team coverage before deadline"
+        },
+        {
+          "id": "HO-101",
+          "task": "Harborline webinar, suppression evidence",
+          "team": "QA",
+          "due_utc": "2026-12-21T04:30:00+00:00",
+          "assignee": "Bharat Mehta",
+          "coverage_at_utc": "2026-12-21T03:15:00+00:00",
+          "decision": "HOLD",
+          "reason": "required QA evidence missing"
+        },
+        {
+          "id": "HO-103",
+          "task": "Northline trial, seed proof",
+          "team": "MOPS",
+          "due_utc": "2026-12-21T05:30:00+00:00",
+          "assignee": "Ananya Rao",
+          "coverage_at_utc": "2026-12-21T02:50:00+00:00",
+          "decision": "REVIEW",
+          "reason": "review QA-410 before authorizing work"
+        }
+      ],
+      "after": [
+        {
+          "id": "HO-104",
+          "task": "Westmere launch, send owner handback",
+          "team": "MOPS",
+          "due_utc": "2026-12-21T02:45:00+00:00",
+          "assignee": null,
+          "coverage_at_utc": null,
+          "decision": "ESCALATE",
+          "reason": "deadline reached"
+        },
+        {
+          "id": "HO-102",
+          "task": "Linden renewal, CRM audience check",
+          "team": "CRM",
+          "due_utc": "2026-12-21T03:30:00+00:00",
+          "assignee": "Dev Patel",
+          "coverage_at_utc": "2026-12-21T03:00:00+00:00",
+          "decision": "REVIEW",
+          "reason": "review QA-409 before authorizing work"
+        },
+        {
+          "id": "HO-101",
+          "task": "Harborline webinar, suppression evidence",
+          "team": "QA",
+          "due_utc": "2026-12-21T04:30:00+00:00",
+          "assignee": "Bharat Mehta",
+          "coverage_at_utc": "2026-12-21T03:15:00+00:00",
+          "decision": "REVIEW",
+          "reason": "review QA-411 before authorizing work"
+        },
+        {
+          "id": "HO-103",
+          "task": "Northline trial, seed proof",
+          "team": "MOPS",
+          "due_utc": "2026-12-21T05:30:00+00:00",
+          "assignee": "Ananya Rao",
+          "coverage_at_utc": "2026-12-21T02:50:00+00:00",
+          "decision": "REVIEW",
+          "reason": "review QA-410 before authorizing work"
+        }
+      ],
+      "changes": [
+        "HO-102",
+        "HO-101"
+      ]
+    },
+    "self_approval_refused": "Workflow step accept approval must be granted by someone other than 'ananya.rao'"
+  },
+  "output": [
+    {
+      "before": [
+        {
+          "id": "HO-104",
+          "task": "Westmere launch, send owner handback",
+          "team": "MOPS",
+          "due_utc": "2026-12-21T02:45:00+00:00",
+          "assignee": null,
+          "coverage_at_utc": null,
+          "decision": "ESCALATE",
+          "reason": "deadline reached"
+        },
+        {
+          "id": "HO-102",
+          "task": "Linden renewal, CRM audience check",
+          "team": "CRM",
+          "due_utc": "2026-12-21T03:30:00+00:00",
+          "assignee": null,
+          "coverage_at_utc": null,
+          "decision": "ESCALATE",
+          "reason": "no team coverage before deadline"
+        },
+        {
+          "id": "HO-101",
+          "task": "Harborline webinar, suppression evidence",
+          "team": "QA",
+          "due_utc": "2026-12-21T04:30:00+00:00",
+          "assignee": "Bharat Mehta",
+          "coverage_at_utc": "2026-12-21T03:15:00+00:00",
+          "decision": "HOLD",
+          "reason": "required QA evidence missing"
+        },
+        {
+          "id": "HO-103",
+          "task": "Northline trial, seed proof",
+          "team": "MOPS",
+          "due_utc": "2026-12-21T05:30:00+00:00",
+          "assignee": "Ananya Rao",
+          "coverage_at_utc": "2026-12-21T02:50:00+00:00",
+          "decision": "REVIEW",
+          "reason": "review QA-410 before authorizing work"
+        }
+      ],
+      "after": [
+        {
+          "id": "HO-104",
+          "task": "Westmere launch, send owner handback",
+          "team": "MOPS",
+          "due_utc": "2026-12-21T02:45:00+00:00",
+          "assignee": null,
+          "coverage_at_utc": null,
+          "decision": "ESCALATE",
+          "reason": "deadline reached"
+        },
+        {
+          "id": "HO-102",
+          "task": "Linden renewal, CRM audience check",
+          "team": "CRM",
+          "due_utc": "2026-12-21T03:30:00+00:00",
+          "assignee": "Dev Patel",
+          "coverage_at_utc": "2026-12-21T03:00:00+00:00",
+          "decision": "REVIEW",
+          "reason": "review QA-409 before authorizing work"
+        },
+        {
+          "id": "HO-101",
+          "task": "Harborline webinar, suppression evidence",
+          "team": "QA",
+          "due_utc": "2026-12-21T04:30:00+00:00",
+          "assignee": "Bharat Mehta",
+          "coverage_at_utc": "2026-12-21T03:15:00+00:00",
+          "decision": "REVIEW",
+          "reason": "review QA-411 before authorizing work"
+        },
+        {
+          "id": "HO-103",
+          "task": "Northline trial, seed proof",
+          "team": "MOPS",
+          "due_utc": "2026-12-21T05:30:00+00:00",
+          "assignee": "Ananya Rao",
+          "coverage_at_utc": "2026-12-21T02:50:00+00:00",
+          "decision": "REVIEW",
+          "reason": "review QA-410 before authorizing work"
+        }
+      ],
+      "changes": [
+        "HO-102",
+        "HO-101"
+      ]
+    }
+  ],
+  "record": {
+    "shift": "2026-12-21T08:20:00+05:30",
+    "handed_over_by": "ananya.rao",
+    "accepted_by": "dev.patel",
+    "open_escalations": [
+      "HO-104"
+    ],
+    "for_review": [
+      "HO-102",
+      "HO-101",
+      "HO-103"
+    ],
+    "changes": [
+      "HO-102",
+      "HO-101"
+    ],
+    "sha256": "463cd3c44132a17a4a5e3838872cc7ce97d4fce19f687732af7bc9ded872f343"
+  }
+}
