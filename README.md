@@ -39,7 +39,7 @@ Three blockers become one. Westmere is the control: a better roster cannot undo 
 
 ## Run it
 
-Linux or macOS with Node 22+ (CI uses 24) and Python 3.11+. No Gateway, model, account or paid service.
+Linux with Node 22+ (CI uses 24) and Python 3.11+. No Gateway, model, account or paid service.
 
     npm install --prefix .runtime --ignore-scripts --no-audit --no-fund openclaw@2026.12.16 @openclaw/lobster@2026.12.16
     python3 -m unittest -v
