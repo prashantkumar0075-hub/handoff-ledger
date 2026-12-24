@@ -62,6 +62,36 @@ Expected output of `node demo.mjs`:
 
 **Try the boundary:** set Dev's revised start in `revised.json` to `09:00`. Linden returns to ESCALATE because zero minutes remain to do the check.
 
+## Use it from an OpenClaw agent
+
+The repository is also an OpenClaw workspace. `skills/handoff-ledger/SKILL.md` teaches the agent the handoff, so the outgoing lead can ask for it in chat and the incoming lead can accept it later, from their own message.
+
+```mermaid
+sequenceDiagram
+  participant A as Ananya (outgoing)
+  participant O as OpenClaw agent
+  participant L as Lobster
+  participant D as Dev (incoming)
+  A->>O: /handoff-ledger
+  O->>L: handoff.mjs check --outgoing ananya.rao
+  L-->>O: paused at the approval gate
+  O-->>A: 1 blocked, 3 for review (table)
+  A->>O: "I'll accept it myself"
+  O->>L: accept --by ananya.rao
+  L-->>O: REFUSED: needs someone other than ananya.rao
+  D->>O: "Accepting the handoff"
+  O->>L: accept --by dev.patel
+  L-->>O: SEALED, sha256 463cd3c44132
+```
+
+Point an agent workspace at this folder, run the `npm install` line above, and the skill shows as **Ready** in `openclaw skills info handoff-ledger`. The agent uses its `exec` tool to call `handoff.mjs`, which runs the official Lobster plugin and keeps the paused approval in `.handoff/pending.json`, so the accept can arrive hours later in a new process. A second handoff can't be opened while one is waiting.
+
+    node handoff.mjs check  --outgoing ananya.rao
+    node handoff.mjs accept --by ananya.rao   # exit 2: REFUSED
+    node handoff.mjs accept --by dev.patel    # SEALED · sha256 463cd3c44132
+
+`./agent-check.sh` proves this path with the real OpenClaw CLI (Node 24.16+): the skill loads as Ready, the self-approval is refused in a separate process, and the seal matches `example.json`. CI runs it on every push.
+
 ## Limits
 
 Fictional data only. Nothing connects to Salesforce or any production system, and nothing sends a message. The ledger checks that a proof reference exists; a person still inspects the evidence and decides. Review is always a human decision.

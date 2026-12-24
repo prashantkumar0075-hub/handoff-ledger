@@ -13,4 +13,5 @@ jobs:
       - run: python3 -m unittest -v
       - run: node demo.mjs
       - run: python3 verify.py
+      - run: ./agent-check.sh
       - run: diff <(python3 -c "import json;print(json.load(open('receipt.json'))['record']['sha256'])") <(python3 -c "import json;print(json.load(open('example.json'))['record']['sha256'])")
